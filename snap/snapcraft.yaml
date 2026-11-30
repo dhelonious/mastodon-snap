@@ -1,6 +1,6 @@
 name: mastodon-server
 title: Mastodon Server
-version: 5.0.0-rc.2snap1
+version: 5.0.0-rc.3snap1
 summary: Unofficial snap for Mastodon (decentralized social media)
 description: |
   Mastodon is a free, open-source social network server based on ActivityPub
@@ -726,8 +726,8 @@ parts:
 
   libvips:
     # NOTE: https://github.com/libvips/libvips/releases/latest
-    source: https://github.com/libvips/libvips/archive/refs/tags/v8.18.7.tar.gz
-    source-checksum: sha256/5024b4b36f20e722c267f4a9bfbdbbafb3b37d48d7125cf425c55bbf76cc9286
+    source: https://github.com/libvips/libvips/archive/refs/tags/v8.19.0.tar.gz
+    source-checksum: sha256/d2709ccbd714869f4a3a2843a80ff2dbf14eef69a0812137ee14bd0ac142fab5
     plugin: nil
     build-packages:
       - meson
@@ -868,8 +868,8 @@ parts:
       - ffmpeg
       - rsync
     # NOTE: https://github.com/mastodon/mastodon/releases/latest
-    source: https://github.com/mastodon/mastodon/archive/refs/tags/v5.0.0-rc.2.tar.gz
-    source-checksum: sha256/8ee78dc1a15c27be213bfd5da727b3b7b6d8c1a841b17531036dc3ae08d64bfe
+    source: https://github.com/mastodon/mastodon/archive/refs/tags/v5.0.0-rc.3.tar.gz
+    source-checksum: sha256/499244fdb844fa9dcf2ced2febfc87829f172a248a96d3e935e929ab7ed59953
     plugin: nil
     build-packages:
       - git
@@ -889,7 +889,7 @@ parts:
     build-environment:
       - YARN_VERSION: "4.19.0" # NOTE: https://github.com/yarnpkg/berry/releases/latest
       - RUBY_BRANCH: "4.0" # NOTE: must be updated with ruby source
-      - BUNDLER_VERSION: "4.1.0" # NOTE: see `Gemfile.lock`
+      - BUNDLER_VERSION: "4.1.1" # NOTE: see `Gemfile.lock`
       - RAILS_ENV: production
       - NODE_ENV: production
       - OTP_SECRET: precompile_placeholder
