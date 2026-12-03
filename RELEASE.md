@@ -1,6 +1,6 @@
-# Unofficial Snap for Mastodon 5.0.0-rc.3
+# Unofficial Snap for Mastodon 5.0.0
 
-See the release notes for Mastodon: https://github.com/mastodon/mastodon/releases/tag/v5.0.0-rc.3
+See the release notes for Mastodon: https://github.com/mastodon/mastodon/releases/tag/v5.0.0
 
 This release also includes:
 
@@ -8,12 +8,13 @@ This release also includes:
 * ffmpeg 9.1
 * libvips 8.19.0
 * nginx 1.31.9
-* node 26.13.1
+* node 26.14.0
 * pgbouncer 1.26.1
 * postgres 18.7
 * redis 8.12.0
 * ruby 4.0.10
 
-Changelog for 5.0.0-rc.3snap1:
+Changelog for 5.0.0snap1:
 
-* Upgrade libvips to 8.19.0
+* Upgrade bird-ui to 5.0.0-2026-12-02
+* Upgrade node to 26.14.0
