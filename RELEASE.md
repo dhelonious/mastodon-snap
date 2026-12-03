@@ -14,7 +14,6 @@ This release also includes:
 * redis 8.12.0
 * ruby 4.0.10
 
-Changelog for 5.0.0snap1:
+Changelog for 5.0.0snap2:
 
 * Upgrade bird-ui to 5.0.0-2026-12-02
-* Upgrade node to 26.14.0
