@@ -11,9 +11,9 @@ This release also includes:
 * node 26.14.0
 * pgbouncer 1.26.1
 * postgres 18.7
-* redis 8.12.0
+* redis 8.12.2
 * ruby 4.0.10
 
-Changelog for 5.0.0snap2:
+Changelog for 5.0.0snap3:
 
-* Upgrade bird-ui to 5.0.0-2026-12-02
+* Upgrade redis to 8.12.2

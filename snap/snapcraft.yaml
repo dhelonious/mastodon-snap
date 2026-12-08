@@ -1,6 +1,6 @@
 name: mastodon-server
 title: Mastodon Server
-version: 5.0.0snap2
+version: 5.0.0snap3
 summary: Unofficial snap for Mastodon (decentralized social media)
 description: |
   Mastodon is a free, open-source social network server based on ActivityPub
@@ -571,8 +571,8 @@ parts:
     after:
       - redis-customizations
     # NOTE: https://github.com/redis/redis/releases/latest
-    source: https://download.redis.io/releases/redis-8.12.0.tar.gz
-    source-checksum: sha256/b0100a879b2d45dc97d8fda941127609d648f8913008db1b65a2f72a8ae36c8b
+    source: https://download.redis.io/releases/redis-8.12.2.tar.gz
+    source-checksum: sha256/4e8d8d5d9922eff2357a1c091bf1dc88438c3cded5dd1a826b38d0a8dd667c00
     plugin: make
     override-build: |
       set -eux
