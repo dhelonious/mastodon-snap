@@ -1,6 +1,6 @@
 name: mastodon-server
 title: Mastodon Server
-version: 5.0.0snap3
+version: 5.0.1snap1
 summary: Unofficial snap for Mastodon (decentralized social media)
 description: |
   Mastodon is a free, open-source social network server based on ActivityPub
@@ -596,8 +596,8 @@ parts:
       - acme-customizations
       - curl
     # NOTE: https://github.com/acmesh-official/acme.sh/releases/latest
-    source: https://github.com/acmesh-official/acme.sh/archive/refs/tags/3.1.7.tar.gz
-    source-checksum: sha256/1b674f31aab8844e0ed770d4a5907a777d259f58b476c5f9334cc846832081e7
+    source: https://github.com/acmesh-official/acme.sh/archive/refs/tags/3.1.8.tar.gz
+    source-checksum: sha256/86aaff8ad8b4fd1c93a3fd376d2f7a90640d904fd84ccb28fdb60bdd72a1a3a7
     plugin: dump
     organize:
       "*": acme/
@@ -625,13 +625,13 @@ parts:
       set -eux
       case "$SNAP_ARCH" in
       "amd64")
-        source="https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-x64.tar.gz"
-        checksum="a7fa9204c3f21869de0e3e6658ad8fbd119ade99de373d5791c3b72a7f34341c"
+        source="https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-x64.tar.gz"
+        checksum="a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0"
         arch="x64"
         ;;
       "arm64")
-        source="https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-arm64.tar.gz"
-        checksum="206121672327663b8b41d73a3a72bd412f4e5d336aad55cbdb3abe4af06787c7"
+        source="https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-arm64.tar.gz"
+        checksum="7fee839b2ac4e5f1ed4cf56c2e484b317e9ca8e06b7829fa10ba465a98251e67"
         arch="arm64"
         ;;
       *)
@@ -868,8 +868,8 @@ parts:
       - ffmpeg
       - rsync
     # NOTE: https://github.com/mastodon/mastodon/releases/latest
-    source: https://github.com/mastodon/mastodon/archive/refs/tags/v5.0.0.tar.gz
-    source-checksum: sha256/39c884eca772bc5e6f948dbe4a4d7b785202ec3606598deb240b98e0940324a3
+    source: https://github.com/mastodon/mastodon/archive/refs/tags/v5.0.1.tar.gz
+    source-checksum: sha256/8b7a751e034ac031e078b15666e6de3f24fcc00ef4e4f41e83d1834ac58bb783
     plugin: nil
     build-packages:
       - git
