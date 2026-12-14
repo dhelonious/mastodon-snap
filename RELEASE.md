@@ -1,6 +1,6 @@
-# Unofficial Snap for Mastodon 5.0.1
+# Unofficial Snap for Mastodon 5.0.2
 
-See the release notes for Mastodon: https://github.com/mastodon/mastodon/releases/tag/v5.0.1
+See the release notes for Mastodon: https://github.com/mastodon/mastodon/releases/tag/v5.0.2
 
 This release also includes:
 
@@ -13,9 +13,3 @@ This release also includes:
 * postgres 18.7
 * redis 8.12.2
 * ruby 4.0.10
-
-Changelog for 5.0.1snap1:
-
-* Upgrade acme.sh to 3.1.8
-* Upgrade redis to 8.12.2
-* Upgrade node to 26.15.0
