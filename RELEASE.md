@@ -9,7 +9,11 @@ This release also includes:
 * libvips 8.19.0
 * nginx 1.31.9
 * node 26.15.0
-* pgbouncer 1.26.1
+* pgbouncer 1.26.2
 * postgres 18.7
 * redis 8.12.2
 * ruby 4.0.10
+
+Changelog for 5.0.2snap2:
+
+* Upgrade pgbouncer to 1.26.2
