@@ -1,6 +1,6 @@
 name: mastodon-server
 title: Mastodon Server
-version: 5.0.2snap2
+version: 5.0.3snap1
 summary: Unofficial snap for Mastodon (decentralized social media)
 description: |
   Mastodon is a free, open-source social network server based on ActivityPub
@@ -625,13 +625,13 @@ parts:
       set -eux
       case "$SNAP_ARCH" in
       "amd64")
-        source="https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-x64.tar.gz"
-        checksum="a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0"
+        source="https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-x64.tar.gz"
+        checksum="1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd"
         arch="x64"
         ;;
       "arm64")
-        source="https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-arm64.tar.gz"
-        checksum="7fee839b2ac4e5f1ed4cf56c2e484b317e9ca8e06b7829fa10ba465a98251e67"
+        source="https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-arm64.tar.gz"
+        checksum="445cbe20f8dd106dabd470c81bcb0f7758684dac81dc2b68dffcb8af6de927b5"
         arch="arm64"
         ;;
       *)
@@ -868,8 +868,8 @@ parts:
       - ffmpeg
       - rsync
     # NOTE: https://github.com/mastodon/mastodon/releases/latest
-    source: https://github.com/mastodon/mastodon/archive/refs/tags/v5.0.2.tar.gz
-    source-checksum: sha256/3100434377b0ad757d7336ef090929e48969e602b2b7c4ac405d739d6ab1f2b3
+    source: https://github.com/mastodon/mastodon/archive/refs/tags/v5.0.3.tar.gz
+    source-checksum: sha256/f62d8822d9ac540d5f1299b14df4aec598eba30e8cf089a1f3e2fcfbba98f7ef
     plugin: nil
     build-packages:
       - git
