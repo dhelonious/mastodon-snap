@@ -1,6 +1,6 @@
 name: mastodon-server
 title: Mastodon Server
-version: 5.0.3snap1
+version: 5.0.4snap1
 summary: Unofficial snap for Mastodon (decentralized social media)
 description: |
   Mastodon is a free, open-source social network server based on ActivityPub
@@ -868,8 +868,8 @@ parts:
       - ffmpeg
       - rsync
     # NOTE: https://github.com/mastodon/mastodon/releases/latest
-    source: https://github.com/mastodon/mastodon/archive/refs/tags/v5.0.3.tar.gz
-    source-checksum: sha256/f62d8822d9ac540d5f1299b14df4aec598eba30e8cf089a1f3e2fcfbba98f7ef
+    source: https://github.com/mastodon/mastodon/archive/refs/tags/v5.0.4.tar.gz
+    source-checksum: sha256/5736414e8fc23e17cc7201b517f8af5318195b664575824c89783e8ee9048661
     plugin: nil
     build-packages:
       - git
